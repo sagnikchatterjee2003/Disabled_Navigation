@@ -56,5 +56,7 @@ By achieving these objectives, the invention aims to enhance the mobility, indep
 </p>
 <p align="center">Fig 5</p>
 
-Final Demo Video: https://github.com/sagnikchatterjee2003/Disabled_Navigation/releases/download/Demo_Video/Final.Full.Model.Demo.mp4
+<h2>5.  Final Demo Video</h2>
+[![Watch the video](assets/thumbnail.png)]([https://youtube.com](https://youtu.be/c26RECXQO64))
+
 
