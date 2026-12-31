@@ -1,6 +1,6 @@
 # Disabled_Navigation
 
-1.  Introduction
+<h2>1.  Introduction</h2>
 
 Navigating unfamiliar environments is a significant challenge for differently abled individuals, particularly those with visual impairments. Traditional mobility aids like white canes and guide dogs provide limited assistance in detecting obstacles, identifying hazards, or offering detailed environmental context. With the advancement of sensor technologies and wearable devices, there is an opportunity to create an innovative solution that enhances the mobility and independence of such individuals.
 
