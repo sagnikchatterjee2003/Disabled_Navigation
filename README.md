@@ -11,7 +11,7 @@ Additional features, such as object detection and face recognition, further enha
 This project aims to empower differently abled individuals with the tools to navigate independently, improving their quality of life, social inclusion, and participation in everyday activities while reducing reliance on caregivers.
 
 
-2.  Objective
+<h2>2.  Objective</h2>
 
 The primary objective of this invention is to develop a wearable navigation system that empowers differently abled individuals, particularly those with visual impairments, to navigate unfamiliar environments independently and safely. The specific objectives include:
 
@@ -28,7 +28,7 @@ e.  User-Centric Design: To create a wearable device that is comfortable, user-f
 By achieving these objectives, the invention aims to enhance the mobility, independence, and quality of life for differently abled individuals while reducing their reliance on caregivers.
 
 
-4.  Model Schematics
+<h2>4.  Model Schematics</h2>
 <p align="center">
 <img width="1280" height="596" alt="Slide1" src="https://github.com/user-attachments/assets/b4e0ffc1-f9b6-4f77-9fc5-e90bdd95fd94" />
 </p>
@@ -40,4 +40,20 @@ By achieving these objectives, the invention aims to enhance the mobility, indep
 <p align="center">Fig 2</p>
 
 
-4.  Final 
+<h2>4.  Final Working Model</h2>
+<p align="center">
+<img width="655" height="504" alt="Slide4" src="https://github.com/user-attachments/assets/2677cd04-511e-4847-9a45-719ce9db928a" />
+</p>
+<p align="center">Fig 3</p>
+
+<p align="center">
+<img width="306" height="457" alt="Slide5" src="https://github.com/user-attachments/assets/2fee0a6c-5ea4-41d7-80c1-e74cbae97ef7" />
+</p>
+<p align="center">Fig 4</p>
+
+<p align="center">
+<img width="511" height="444" alt="Drawing" src="https://github.com/user-attachments/assets/8bd1e96a-3be2-4c56-b76b-ab5521d8f0b1" />
+</p>
+<p align="center">Fig 5</p>
+
+
