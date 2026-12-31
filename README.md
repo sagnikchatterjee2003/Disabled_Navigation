@@ -57,7 +57,9 @@ By achieving these objectives, the invention aims to enhance the mobility, indep
 <p align="center">Fig 5</p>
 
 <h2>5.  Final Demo Video</h2>
-[![Watch the video](https://youtube.com)](https://youtu.be/c26RECXQO64)
+<a href="https://youtu.be/c26RECXQO64">
+  <img src="https://youtube.com" alt="Watch the video" width="600">
+</a>
 
 
 
