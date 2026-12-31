@@ -61,6 +61,7 @@ By achieving these objectives, the invention aims to enhance the mobility, indep
 <a href="https://youtu.be/c26RECXQO64">
   <img src="assets/thumbnail.png" alt="Watch the video" width="600">
 </a>
+
 Click to watch the video
 </p>
 
