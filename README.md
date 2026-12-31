@@ -1,6 +1,7 @@
 # Disabled_Navigation
 
 1.  Introduction
+
 Navigating unfamiliar environments is a significant challenge for differently abled individuals, particularly those with visual impairments. Traditional mobility aids like white canes and guide dogs provide limited assistance in detecting obstacles, identifying hazards, or offering detailed environmental context. With the advancement of sensor technologies and wearable devices, there is an opportunity to create an innovative solution that enhances the mobility and independence of such individuals.
 
 This project focuses on developing a wearable navigation system equipped with lidar, depth cameras, and GPS to detect and interpret the surrounding environment. A core adaptive algorithm processes real-time sensor data to determine the user’s location, orientation, and surroundings. The system provides feedback through a vibration-based interface for directional guidance and audio feedback for verbal clarification, enabling users to avoid obstacles, navigate efficiently, and gain situational awareness.
@@ -10,6 +11,7 @@ Additional features, such as object detection and face recognition, further enha
 This project aims to empower differently abled individuals with the tools to navigate independently, improving their quality of life, social inclusion, and participation in everyday activities while reducing reliance on caregivers.
 
 2.  Objective
+
 The primary objective of this invention is to develop a wearable navigation system that empowers differently abled individuals, particularly those with visual impairments, to navigate unfamiliar environments independently and safely. The specific objectives include:
 a.  Real-Time Navigation Assistance: To design a system that integrates advanced sensors, including lidar, depth cameras, and GPS, to detect the surrounding environment and provide real-time feedback for obstacle avoidance and pathfinding.
 b.  Enhanced User Interaction: To implement a vibration-based interface for directional guidance and audio feedback for verbal clarification, enabling users to understand their surroundings effectively.
